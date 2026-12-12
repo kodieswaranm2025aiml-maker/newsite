@@ -15,6 +15,7 @@ const Menu = lazy(() => import('./pages/Menu.jsx'));
 const FoodDetails = lazy(() => import('./pages/FoodDetails.jsx'));
 const Cart = lazy(() => import('./pages/Cart.jsx'));
 const Checkout = lazy(() => import('./pages/Checkout.jsx'));
+const Payment = lazy(() => import('./pages/Payment.jsx'));
 const OrderConfirmation = lazy(() => import('./pages/OrderConfirmation.jsx'));
 const Orders = lazy(() => import('./pages/Orders.jsx'));
 const OrderTracking = lazy(() => import('./pages/OrderTracking.jsx'));
@@ -50,6 +51,7 @@ export default function App() {
 
           <Route element={<ProtectedRoute />}>
             <Route path="/checkout" element={<Checkout />} />
+            <Route path="/payment/:id" element={<Payment />} />
             <Route path="/order-confirmation/:id" element={<OrderConfirmation />} />
             <Route path="/orders" element={<Orders />} />
             <Route path="/orders/:id" element={<OrderTracking />} />

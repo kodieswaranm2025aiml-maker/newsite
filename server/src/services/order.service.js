@@ -38,7 +38,8 @@ export async function placeOrderFromCart(userId, { fulfillment, deliveryLocation
     fulfillment,
     deliveryLocation: fulfillment === 'delivery' ? deliveryLocation : '',
     paymentMethod,
-    paymentStatus: paymentMethod === 'cash' ? 'pending' : 'paid',
+    // Never mark an online order paid before a payment provider verifies it.
+    paymentStatus: 'pending',
     note,
     statusHistory: [{ status: 'Placed' }],
   });
@@ -55,6 +56,23 @@ export async function placeOrderFromCart(userId, { fulfillment, deliveryLocation
   return order;
 }
 
+/**
+ * Explicitly demo-only payment completion. Production payments must be verified
+ * by a gateway webhook; the browser must never be trusted to confirm a real payment.
+ */
+export async function completeDemoPayment(orderId, userId) {
+  if (process.env.NODE_ENV === 'production') {
+    throw ApiError.badRequest('Demo payments are disabled in production. Use the configured payment gateway.');
+  }
+  const order = await Order.findOne({ _id: orderId, userId });
+  if (!order) throw ApiError.notFound('Order not found');
+  if (order.paymentMethod === 'cash') throw ApiError.badRequest('Cash orders are paid at the counter');
+  if (order.paymentStatus === 'paid') return order;
+  order.paymentStatus = 'paid';
+  await order.save();
+  return order;
+}
+
 export async function changeStatus(orderId, nextStatus, reason = '') {
   const order = await Order.findById(orderId);
   if (!order) throw ApiError.notFound('Order not found');
@@ -68,7 +86,7 @@ export async function changeStatus(orderId, nextStatus, reason = '') {
   order.status = nextStatus;
   order.statusHistory.push({ status: nextStatus });
   if (nextStatus === 'Rejected') order.rejectionReason = reason || 'Rejected by canteen';
-  if (nextStatus === 'Completed') order.paymentStatus = 'paid';
+  if (nextStatus === 'Completed' && order.paymentMethod === 'cash') order.paymentStatus = 'paid';
   await order.save();
   return order;
 }

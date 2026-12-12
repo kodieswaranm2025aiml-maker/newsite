@@ -29,8 +29,13 @@ export default function Checkout() {
     try {
       const { order } = await orderApi.place(form);
       setServerCart({ items: [] });
-      toast.success('Order placed! 🎉');
-      navigate(`/order-confirmation/${order._id}`, { replace: true });
+      toast.success('Order created successfully');
+      navigate(
+        order.paymentMethod === 'cash'
+          ? `/order-confirmation/${order._id}`
+          : `/payment/${order._id}`,
+        { replace: true }
+      );
     } catch (err) {
       toast.error(getErrorMessage(err));
       refresh();
@@ -83,11 +88,17 @@ export default function Checkout() {
             <h2 className="mb-4 flex items-center gap-2 font-bold"><CreditCard className="h-4 w-4" /> 2. Payment method</h2>
             <div className="grid gap-3 sm:grid-cols-3">
               {PAYMENT_METHODS.map((p) => (
-                <Option key={p.key} name="paymentMethod" value={p.key} title={p.label} />
+                <Option
+                  key={p.key}
+                  name="paymentMethod"
+                  value={p.key}
+                  title={p.label}
+                  hint={p.key === 'cash' ? 'Pay when you collect' : p.key === 'upi' ? 'UPI QR demo screen' : 'Card form demo screen'}
+                />
               ))}
             </div>
-            <p className="mt-3 text-xs text-ink-500">
-              UPI and card are recorded as paid at the counter in this demo. Plug in Razorpay or Stripe for live payments.
+            <p className="mt-3 rounded-xl bg-amber-50 p-3 text-xs text-amber-800">
+              UPI and card checkout currently run in demo mode only. No real payment is collected. A live payment gateway must be configured before accepting real payments.
             </p>
           </section>
 
@@ -123,8 +134,8 @@ export default function Checkout() {
             <span>Total</span>
             <span>{money(total)}</span>
           </div>
-          <button className="btn-primary mt-5 w-full py-3" disabled={placing || hasUnavailable}>
-            {placing && <Spinner className="h-4 w-4" />} Place order · {money(total)}
+          <button className="btn-primary mt-5 w-full py-3" disabled={placing || hasUnavailable || cartLoading || !items.length}>
+            {placing && <Spinner className="h-4 w-4" />} Continue · {money(total)}
           </button>
           <Link to="/cart" className="mt-2 block text-center text-sm font-semibold text-brand-700 hover:underline">Edit cart</Link>
         </aside>

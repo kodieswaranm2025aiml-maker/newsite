@@ -48,7 +48,15 @@ export default function Payment() {
     const digits = card.number.replace(/\s/g, '');
     if (card.name.trim().length < 2) return setCardError('Enter the cardholder name.');
     if (!/^\d{16}$/.test(digits)) return setCardError('For this demo, enter a 16-digit test card number.');
+    const checksum = digits.split('').reverse().reduce((total, digit, index) => {
+      let value = Number(digit);
+      if (index % 2 === 1) { value *= 2; if (value > 9) value -= 9; }
+      return total + value;
+    }, 0);
+    if (checksum % 10 !== 0) return setCardError('Use a valid demo card number, such as 4242 4242 4242 4242.');
     if (!/^(0[1-9]|1[0-2])\/\d{2}$/.test(card.expiry)) return setCardError('Enter expiry as MM/YY.');
+    const [month, year] = card.expiry.split('/').map(Number);
+    if (new Date(2000 + year, month, 0, 23, 59, 59) < new Date()) return setCardError('This demo card has expired.');
     if (!/^\d{3,4}$/.test(card.cvv)) return setCardError('Enter a 3 or 4 digit demo CVV.');
     setCardError('');
     finishDemoPayment();

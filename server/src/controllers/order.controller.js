@@ -11,6 +11,12 @@ export const placeOrder = asyncHandler(async (req, res) => {
   res.status(201).json({ success: true, order, message: 'Order placed successfully' });
 });
 
+// POST /api/orders/:id/demo-payment — development only; never a real gateway confirmation.
+export const completeDemoPayment = asyncHandler(async (req, res) => {
+  const order = await orderService.completeDemoPayment(req.params.id, req.user._id);
+  res.json({ success: true, order, message: 'Demo payment completed. No money was transferred.' });
+});
+
 // GET /api/orders/my?status=active|past
 export const myOrders = asyncHandler(async (req, res) => {
   const filter = { userId: req.user._id };
@@ -37,7 +43,7 @@ export const cancelOrder = asyncHandler(async (req, res) => {
   res.json({ success: true, order, message: 'Order cancelled' });
 });
 
-// POST /api/orders/:id/reorder  → puts the same items back in the cart
+// POST /api/orders/:id/reorder → puts the same items back in the cart
 export const reorder = asyncHandler(async (req, res) => {
   const order = await Order.findOne({ _id: req.params.id, userId: req.user._id });
   if (!order) throw ApiError.notFound('Order not found');

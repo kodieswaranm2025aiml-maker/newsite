@@ -5,9 +5,7 @@ import { CATEGORY_EMOJI } from '../utils/constants.js';
 /** Image with a friendly fallback if the file is missing. */
 export default function FoodImage({ src, alt, category, className = '' }) {
   const [failed, setFailed] = useState(false);
-  const isKothuPorotta = /kothu\s*(porotta|parotta)/i.test(alt || '');
-  const imageSrc = isKothuPorotta ? '/kothu-porotta.webp' : src;
-  if ((!src && !isKothuPorotta) || failed) {
+  if (!src || failed) {
     return (
       <div className={`flex items-center justify-center bg-gradient-to-br from-brand-50 to-brand-100 ${className}`}>
         <span className="text-5xl" role="img" aria-label={alt}>
@@ -18,7 +16,7 @@ export default function FoodImage({ src, alt, category, className = '' }) {
   }
   return (
     <img
-      src={isKothuPorotta ? imageSrc : imageUrl(src)}
+      src={imageUrl(src)}
       alt={alt}
       loading="lazy"
       onError={() => setFailed(true)}

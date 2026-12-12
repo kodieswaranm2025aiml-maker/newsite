@@ -36,6 +36,7 @@ export const orderApi = {
   place: (body) => data(api.post('/orders', body)),
   mine: (params) => data(api.get('/orders/my', { params })),
   get: (id) => data(api.get(`/orders/${id}`)),
+  completeDemoPayment: (id) => data(api.post(`/orders/${id}/demo-payment`)),
   cancel: (id) => data(api.patch(`/orders/${id}/cancel`)),
   reorder: (id) => data(api.post(`/orders/${id}/reorder`)),
 };

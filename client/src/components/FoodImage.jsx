@@ -9,7 +9,7 @@ const VERIFIED_PHOTOS = {
   'Curd Rice': 'https://static.toiimg.com/photo/64933517.cms',
   'Ghee Roast Dosa': 'https://media-assets.swiggy.com/swiggy/image/upload/fl_lossy%2Cf_auto%2Cq_auto/539b303d3eb4bf5701ff306c15858375',
   // Kal Dosa: Wikimedia Commons, CC BY-SA 4.0 (credit: Sannidhishetty).
-  'Kal Dosa (2 pcs)': 'https://upload.wikimedia.org/wikipedia/commons/3/3a/Dosa_with_Coconut_Chutney.jpg',
+  'Kal Dosa (2 pcs)': 'https://upload.wikimedia.org/wikipedia/commons/1/19/Dosa_with_Coconut_Chutney.jpg',
   // Onion Uttapam: Banana Leaf Kitchen menu photo.
   'Onion Uttapam': 'https://static.wixstatic.com/media/ec36cd_07e4edcdc56341ab85760d6339cc67d3~mv2.jpg',
   'Rava Upma': 'https://media.assettype.com/gulfnews%2F2024-11-18%2F1l8puqn9%2Fguide_to_making_rava_upma_at_home_17f69d100ee_original_ratio.jpg',

@@ -49,10 +49,3 @@ input[type='range'].budget-range::-moz-range-thumb { @apply h-5 w-5 rounded-full
 
 
 
-/* Uploaded 10-second brand intro video fills the first-load screen. */
-.canteen-splash { position: fixed; inset: 0; z-index: 9999; display: grid; place-items: center; overflow: hidden; background: #050505; }
-.splash-video { display: block; width: 100%; height: 100%; object-fit: contain; background: #050505; }
-.splash-video-fallback { color: #f7dfb3; text-align: center; font-family: Georgia,serif; letter-spacing: .12em; }
-.splash-video-fallback h1 { font-size: clamp(2rem, 8vw, 5rem); }
-.splash-video-fallback p { margin-top: 1rem; font: 600 .8rem system-ui,sans-serif; letter-spacing: .35em; }
-.splash-video-fallback button { margin-top: 2rem; padding: .8rem 1.4rem; border: 1px solid #d9a75b; border-radius: 999px; color: #f7dfb3; font: 600 .9rem system-ui,sans-serif; }

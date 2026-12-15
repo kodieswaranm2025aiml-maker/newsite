@@ -8,6 +8,7 @@ import { CATEGORY_EMOJI } from '../utils/constants.js';
 const VERIFIED_PHOTOS = {
   // Exact dish photographs from Wikimedia Commons; attribution is recorded in FOOD_IMAGE_CREDITS.md.
   'Paneer Tikka Roll': 'https://commons.wikimedia.org/wiki/Special:FilePath/Paneer_kathi_roll_homemade.jpg',
+  'Panner Tikka Roll': 'https://commons.wikimedia.org/wiki/Special:FilePath/Paneer_kathi_roll_homemade.jpg',
   'Paneer Tikka Roll (1 pc)': 'https://commons.wikimedia.org/wiki/Special:FilePath/Paneer_kathi_roll_homemade.jpg',
   'Chicken Roll': 'https://commons.wikimedia.org/wiki/Special:FilePath/Kolkata%20Chicken%20Roll.jpg',
   'Chicken Roll (1 pc)': 'https://commons.wikimedia.org/wiki/Special:FilePath/Kolkata%20Chicken%20Roll.jpg',
@@ -15,6 +16,8 @@ const VERIFIED_PHOTOS = {
   'Sprouts Salad': 'https://commons.wikimedia.org/wiki/Special:FilePath/Sprouts%20Salad.JPG',
   'Fruit Bowl': 'https://commons.wikimedia.org/wiki/Special:FilePath/Fruit%20Salad%20Or%20Fruit%20Bowl.jpg',
   'Buttermilk': 'https://commons.wikimedia.org/wiki/Special:FilePath/Masala%20Buttermilk.JPG',
+  'Butter Milk': 'https://commons.wikimedia.org/wiki/Special:FilePath/Masala%20Buttermilk.JPG',
+  'Banana Milkshake': 'https://commons.wikimedia.org/wiki/Special:FilePath/Banana%20Milkshake.jpg',
   'Boiled Eggs': 'https://commons.wikimedia.org/wiki/Special:FilePath/Boiled%20eggs%20on%20a%20white%20plate.jpg',
   'Curd Rice': 'https://static.toiimg.com/photo/64933517.cms',
   'Ghee Roast Dosa': 'https://media-assets.swiggy.com/swiggy/image/upload/fl_lossy%2Cf_auto%2Cq_auto/539b303d3eb4bf5701ff306c15858375',

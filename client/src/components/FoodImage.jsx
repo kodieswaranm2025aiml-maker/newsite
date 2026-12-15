@@ -7,13 +7,22 @@ import { CATEGORY_EMOJI } from '../utils/constants.js';
 // rather than borrowing an unrelated photograph.
 const VERIFIED_PHOTOS = {
   // Exact dish photographs from Wikimedia Commons; attribution is recorded in FOOD_IMAGE_CREDITS.md.
+  'Parotta Salna': 'https://commons.wikimedia.org/wiki/Special:FilePath/Soru%20from%20south%20India%20parotta%20salna.jpg',
+  'Parotta Salna (2 pcs)': 'https://commons.wikimedia.org/wiki/Special:FilePath/Soru%20from%20south%20India%20parotta%20salna.jpg',
+  'Gulab Jamun (2 pcs)': 'https://commons.wikimedia.org/wiki/Special:FilePath/Gulab%20jamun%20in%20a%20cup.jpg',
+  'Gulab Jamun': 'https://commons.wikimedia.org/wiki/Special:FilePath/Gulab%20jamun%20in%20a%20cup.jpg',
+  'Chicken Biryani': 'https://commons.wikimedia.org/wiki/Special:FilePath/Chicken-biriyani.jpg',
+  'Chicken Biriyani': 'https://commons.wikimedia.org/wiki/Special:FilePath/Chicken-biriyani.jpg',
+  'Fresh Lime Juice': 'https://commons.wikimedia.org/wiki/Special:FilePath/Neemboo-Paani%20(Lime%20Water).JPG',
+  'Fresh Lime Juice (Sweet)': 'https://commons.wikimedia.org/wiki/Special:FilePath/Neemboo-Paani%20(Lime%20Water).JPG',
+  'Fresh Lime Juice (Salt)': 'https://commons.wikimedia.org/wiki/Special:FilePath/Neemboo-Paani%20(Lime%20Water).JPG',
   'Paneer Tikka Roll': 'https://commons.wikimedia.org/wiki/Special:FilePath/Paneer_kathi_roll_homemade.jpg',
   'Panner Tikka Roll': 'https://commons.wikimedia.org/wiki/Special:FilePath/Paneer_kathi_roll_homemade.jpg',
   'Paneer Tikka Roll (1 pc)': 'https://commons.wikimedia.org/wiki/Special:FilePath/Paneer_kathi_roll_homemade.jpg',
   'Chicken Roll': 'https://commons.wikimedia.org/wiki/Special:FilePath/Kolkata%20Chicken%20Roll.jpg',
   'Chicken Roll (1 pc)': 'https://commons.wikimedia.org/wiki/Special:FilePath/Kolkata%20Chicken%20Roll.jpg',
   // Indian Kolkata-style egg roll, Wikimedia Commons (Hrishikes, CC BY-SA 4.0).
-  'Egg Roll': 'https://upload.wikimedia.org/wikipedia/commons/5/5a/Egg_roll.jpg',
+  'Egg Roll': 'https://commons.wikimedia.org/wiki/Special:FilePath/Lappa.jpg',
   'Gobi Manchurian': 'https://commons.wikimedia.org/wiki/Special:FilePath/Dry%20Gobi%20Manchurians.JPG',
   'Sprouts Salad': 'https://commons.wikimedia.org/wiki/Special:FilePath/Sprouts%20Salad.JPG',
   'Fruit Bowl': 'https://commons.wikimedia.org/wiki/Special:FilePath/Fruit%20Salad%20Or%20Fruit%20Bowl.jpg',

@@ -17,3 +17,9 @@ Changes: menu image mappings only; no image files were copied into this reposito
 | Banana Milkshake | https://commons.wikimedia.org/wiki/File:Banana_Milkshake.jpg | Deepak Official Id | CC BY-SA 4.0 |
 
 | Egg Roll | https://commons.wikimedia.org/wiki/File:Egg_roll.jpg | Hrishikes | CC BY-SA 4.0 |
+
+| Parotta Salna | https://commons.wikimedia.org/wiki/File:Soru_from_south_India_parotta_salna.jpg | Photographer listed on file page | CC BY-SA 4.0 |
+| Gulab Jamun | https://commons.wikimedia.org/wiki/File:Gulab_jamun_in_a_cup.jpg | Cloud2225 | CC BY-SA 4.0 |
+| Egg Roll | https://commons.wikimedia.org/wiki/File:Egg_roll.jpg | Hrishikes | CC BY-SA 4.0 |
+| Chicken Biryani | https://commons.wikimedia.org/wiki/File:Chicken-biriyani.jpg | Sunanda muni behera | CC BY-SA 4.0 |
+| Fresh Lime Juice | https://commons.wikimedia.org/wiki/File:Neemboo-Paani_(Lime_Water).JPG | See Wikimedia file page | See Wikimedia file page |

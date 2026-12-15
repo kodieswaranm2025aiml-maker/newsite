@@ -2,9 +2,22 @@ import { useState } from 'react';
 import { imageUrl } from '../api/client.js';
 import { CATEGORY_EMOJI } from '../utils/constants.js';
 
-// Stable, item-specific Unsplash photo IDs. Avoids random search results changing
-// a dish into an unrelated food image on each visit.
-const FOOD_PHOTOS = {
+// Exact dish photos added from image results whose subject matched the menu item.
+// Items without a verified match deliberately use their own uploaded menu asset
+// rather than borrowing an unrelated photograph.
+const VERIFIED_PHOTOS = {
+  'Curd Rice': 'https://static.toiimg.com/photo/64933517.cms',
+  'Ghee Roast Dosa': 'https://media-assets.swiggy.com/swiggy/image/upload/fl_lossy%2Cf_auto%2Cq_auto/539b303d3eb4bf5701ff306c15858375',
+  'Rava Upma': 'https://media.assettype.com/gulfnews%2F2024-11-18%2F1l8puqn9%2Fguide_to_making_rava_upma_at_home_17f69d100ee_original_ratio.jpg',
+  'Kothu Parotta': 'https://images.deliveryhero.io/image/talabat/MenuItems/MADURAI_SPLKOTTHU_POROTTA638343723861635700.jpg',
+  'Sakkarai Pongal': 'https://aahaaramonline.com/wp-content/uploads/2013/01/Sakkarai_Pongal-683x1024.jpg',
+  'Mysore Pak': 'https://images.chefpriya.com/traditional-ghee-mysore-pak-delight.png',
+  'Jigarthanda': 'https://media-assets.swiggy.com/swiggy/image/upload/fl_lossy%2Cf_auto%2Cq_auto/FOOD_CATALOG/IMAGES/CMS/2024/10/13/b1b75483-08e6-471c-9eab-1cf09b2d8749_c9cf8a22-3e13-4205-abc6-cbcd29dfa5d5.jpg',
+  'Panagam': 'https://sweetkaramcoffee.in/cdn/shop/files/WhatsApp_Image_2026-04-23_at_9.23.05_PM.jpg?v=1776959908',
+  'Masala Vadai (2 pcs)': 'https://www.malaymail.com/malaymail/uploads/images/2025/10/07/302876.jpg',
+};
+
+const UNSPLASH_PHOTOS = {
   'Masala Dosa': 'photo-1668236543090-82eba5ee5976',
   'Idli Sambar (2 pcs)': 'photo-1589301760014-d929f3979dbc',
   'Pongal': 'photo-1547592180-85f173990554',
@@ -13,7 +26,6 @@ const FOOD_PHOTOS = {
   'Veg Meals': 'photo-1547592180-85f173990554',
   'Chicken Biryani': 'photo-1563379091339-03246963d51a',
   'Egg Biryani': 'photo-1589302168068-964664d93dc0',
-  'Curd Rice': 'photo-1512621776951-a57141f2eefd',
   'Chapati Kurma (2 pcs)': 'photo-1585937421612-70a008356fbe',
   'Veg Roll': 'photo-1626700051175-6818013e1d4f',
   'Paneer Tikka Roll': 'photo-1601050690597-df0568f70950',
@@ -42,20 +54,16 @@ const FOOD_PHOTOS = {
   'Ice Cream Cup': 'photo-1563805042-7684c019e1cb',
 };
 
-const photoUrl = (name) => {
-  const id = FOOD_PHOTOS[name];
+function getPhoto(name) {
+  if (VERIFIED_PHOTOS[name]) return VERIFIED_PHOTOS[name];
+  const id = UNSPLASH_PHOTOS[name];
   return id ? `https://images.unsplash.com/${id}?auto=format&fit=crop&w=640&q=75` : '';
-};
+}
 
-/** Loads a stable food photo, then an uploaded menu image, then a category icon. */
 export default function FoodImage({ src, alt, category, className = '' }) {
-  const [stage, setStage] = useState('photo');
-  const photo = photoUrl(alt);
-  const selected = stage === 'photo' && photo
-    ? photo
-    : stage === 'upload' && src
-      ? imageUrl(src)
-      : '';
+  const photo = getPhoto(alt);
+  const [useUploaded, setUseUploaded] = useState(!photo);
+  const selected = !useUploaded && photo ? photo : src ? imageUrl(src) : '';
 
   if (!selected) {
     return (
@@ -73,7 +81,9 @@ export default function FoodImage({ src, alt, category, className = '' }) {
       height="480"
       loading="lazy"
       decoding="async"
-      onError={() => setStage((current) => current === 'photo' && src ? 'upload' : 'fallback')}
+      onError={() => {
+        if (!useUploaded) setUseUploaded(true);
+      }}
       className={`object-cover ${className}`}
     />
   );

@@ -23,3 +23,6 @@ Changes: menu image mappings only; no image files were copied into this reposito
 | Egg Roll | https://commons.wikimedia.org/wiki/File:Egg_roll.jpg | Hrishikes | CC BY-SA 4.0 |
 | Chicken Biryani | https://commons.wikimedia.org/wiki/File:Chicken-biriyani.jpg | Sunanda muni behera | CC BY-SA 4.0 |
 | Fresh Lime Juice | https://commons.wikimedia.org/wiki/File:Neemboo-Paani_(Lime_Water).JPG | See Wikimedia file page | See Wikimedia file page |
+
+| Egg Roll (updated high-resolution photo) | https://commons.wikimedia.org/wiki/File:EGG_ROLL.JPG | Satadaldas1966 | CC BY-SA 4.0 |
+| Chicken Biryani (updated high-resolution photo) | https://commons.wikimedia.org/wiki/File:Chicken_biryani_2023.jpg | Vis M | CC BY-SA 4.0 |

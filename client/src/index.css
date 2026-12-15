@@ -46,3 +46,43 @@ input[type='range'].budget-range::-moz-range-thumb { @apply h-5 w-5 rounded-full
 
 .no-scrollbar::-webkit-scrollbar { display: none; }
 .no-scrollbar { scrollbar-width: none; }
+
+
+/* Full-screen cinematic welcome intro */
+.canteen-splash {
+  position: fixed; inset: 0; z-index: 9999; display: flex; flex-direction: column;
+  align-items: center; justify-content: center; overflow: hidden; color: #fff7e8;
+  background: radial-gradient(ellipse at 50% 42%, #382515 0%, #17120e 38%, #080808 78%);
+  animation: splash-fade-in .5s ease both;
+}
+.canteen-splash::before {
+  content: ''; position: absolute; inset: 0; opacity: .24;
+  background-image: radial-gradient(#f5c16a 1px, transparent 1px);
+  background-size: 42px 42px; mask-image: radial-gradient(ellipse, black, transparent 72%);
+}
+.splash-glow { position: absolute; width: min(72vw, 650px); aspect-ratio: 1; border-radius: 50%;
+  background: #d78b2b; filter: blur(100px); opacity: .15; animation: splash-pulse 3s ease-in-out infinite; }
+.canteen-splash h1 { position: relative; margin-top: 24px; text-align: center; font-family: Georgia,serif;
+  font-size: clamp(2.5rem, 8vw, 5.5rem); line-height: .92; letter-spacing: .06em;
+  color: #f7dfb3; text-shadow: 0 3px 22px #e5a64b88; animation: splash-rise 1s .4s both; }
+.canteen-splash p { position: relative; margin-top: 20px; font-size: .75rem; letter-spacing: .38em;
+  color: #eacb9a; animation: splash-rise 1s .7s both; }
+.splash-food { position: relative; display: grid; place-items: center; width: clamp(120px, 23vw, 190px);
+  aspect-ratio: 1; border: 1px solid #d9a75b99; border-radius: 50%; font-size: clamp(4rem, 10vw, 6rem);
+  background: radial-gradient(circle, #fff1d51c, transparent 68%); box-shadow: 0 0 70px #e2a64b35, inset 0 0 35px #e2a64b20;
+  animation: splash-float 3s ease-in-out infinite; }
+.splash-orbit { position: absolute; width: clamp(190px, 35vw, 280px); aspect-ratio: 1; border: 1px solid #d9a75b66;
+  border-radius: 50%; transform: rotate(-25deg) scaleY(.42); }
+.splash-orbit-one { animation: splash-spin 8s linear infinite; }
+.splash-orbit-two { width: clamp(235px, 43vw, 350px); border-color: #f5d69b44; transform: rotate(35deg) scaleY(.42); animation: splash-spin 12s linear infinite reverse; }
+.splash-sparks { position: absolute; top: 22%; color: #e9b65f; letter-spacing: 1.5rem; font-size: 1.2rem; animation: splash-twinkle 1.8s ease-in-out infinite alternate; }
+.splash-progress { position: absolute; bottom: 9%; width: 150px; height: 2px; overflow: hidden; background: #ffffff22; }
+.splash-progress span { display: block; height: 100%; width: 40%; background: #edc27d; animation: splash-load 4.5s ease-in-out forwards; }
+@keyframes splash-fade-in { from { opacity: 0 } to { opacity: 1 } }
+@keyframes splash-rise { from { opacity: 0; transform: translateY(18px) } to { opacity: 1; transform: translateY(0) } }
+@keyframes splash-pulse { 50% { opacity: .26; transform: scale(1.12) } }
+@keyframes splash-float { 50% { transform: translateY(-9px) scale(1.03) } }
+@keyframes splash-spin { to { rotate: 360deg } }
+@keyframes splash-twinkle { to { opacity: .35; transform: scale(.8) } }
+@keyframes splash-load { from { width: 0 } to { width: 100% } }
+@media (prefers-reduced-motion: reduce) { .canteen-splash *, .canteen-splash::before { animation-duration: .01ms !important; } }

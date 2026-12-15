@@ -12,6 +12,8 @@ const VERIFIED_PHOTOS = {
   'Paneer Tikka Roll (1 pc)': 'https://commons.wikimedia.org/wiki/Special:FilePath/Paneer_kathi_roll_homemade.jpg',
   'Chicken Roll': 'https://commons.wikimedia.org/wiki/Special:FilePath/Kolkata%20Chicken%20Roll.jpg',
   'Chicken Roll (1 pc)': 'https://commons.wikimedia.org/wiki/Special:FilePath/Kolkata%20Chicken%20Roll.jpg',
+  // Indian Kolkata-style egg roll, Wikimedia Commons (Hrishikes, CC BY-SA 4.0).
+  'Egg Roll': 'https://upload.wikimedia.org/wikipedia/commons/5/5a/Egg_roll.jpg',
   'Gobi Manchurian': 'https://commons.wikimedia.org/wiki/Special:FilePath/Dry%20Gobi%20Manchurians.JPG',
   'Sprouts Salad': 'https://commons.wikimedia.org/wiki/Special:FilePath/Sprouts%20Salad.JPG',
   'Fruit Bowl': 'https://commons.wikimedia.org/wiki/Special:FilePath/Fruit%20Salad%20Or%20Fruit%20Bowl.jpg',

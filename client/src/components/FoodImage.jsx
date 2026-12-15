@@ -22,7 +22,7 @@ const VERIFIED_PHOTOS = {
   'Chicken Roll': 'https://commons.wikimedia.org/wiki/Special:FilePath/Kolkata%20Chicken%20Roll.jpg',
   'Chicken Roll (1 pc)': 'https://commons.wikimedia.org/wiki/Special:FilePath/Kolkata%20Chicken%20Roll.jpg',
   // Indian Kolkata-style egg roll, Wikimedia Commons (Hrishikes, CC BY-SA 4.0).
-  'Egg Roll': 'https://commons.wikimedia.org/wiki/Special:FilePath/Lappa.jpg',
+  'Egg Roll': 'https://commons.wikimedia.org/wiki/Special:FilePath/Egg_roll.jpg',
   'Gobi Manchurian': 'https://commons.wikimedia.org/wiki/Special:FilePath/Dry%20Gobi%20Manchurians.JPG',
   'Sprouts Salad': 'https://commons.wikimedia.org/wiki/Special:FilePath/Sprouts%20Salad.JPG',
   'Fruit Bowl': 'https://commons.wikimedia.org/wiki/Special:FilePath/Fruit%20Salad%20Or%20Fruit%20Bowl.jpg',

@@ -15,3 +15,5 @@ The following menu photographs are served from Wikimedia Commons. Please retain 
 Changes: menu image mappings only; no image files were copied into this repository.
 
 | Banana Milkshake | https://commons.wikimedia.org/wiki/File:Banana_Milkshake.jpg | Deepak Official Id | CC BY-SA 4.0 |
+
+| Egg Roll | https://commons.wikimedia.org/wiki/File:Egg_roll.jpg | Hrishikes | CC BY-SA 4.0 |

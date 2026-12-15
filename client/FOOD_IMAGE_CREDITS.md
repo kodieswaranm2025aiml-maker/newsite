@@ -13,3 +13,5 @@ The following menu photographs are served from Wikimedia Commons. Please retain 
 | Boiled Eggs | https://commons.wikimedia.org/wiki/File:Boiled_eggs_on_a_white_plate.jpg | Nana Pearls | CC0 1.0 |
 
 Changes: menu image mappings only; no image files were copied into this repository.
+
+| Banana Milkshake | https://commons.wikimedia.org/wiki/File:Banana_Milkshake.jpg | Deepak Official Id | CC BY-SA 4.0 |

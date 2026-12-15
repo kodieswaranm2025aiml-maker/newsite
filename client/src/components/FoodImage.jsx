@@ -37,7 +37,7 @@ const FOOD_PHOTOS = {
   'Banana Milkshake': 'photo-1572490122747-3968b75cc699',
   'Buttermilk': 'photo-1547592180-85f173990554',
   'Gulab Jamun (2 pcs)': 'photo-1601303516534-7b2e3e6b1c0f',
-  'Fruit Bowl': 'photo-1498050108023-c5249f4df085',
+  'Fruit Bowl': 'photo-1490474418585-ba9bad8fd0ea',
   'Ice Cream Cup': 'photo-1563805042-7684c019e1cb',
 };
 
@@ -47,10 +47,10 @@ const photoUrl = (name) => FOOD_PHOTOS[name]
 
 /** Displays a crisp dish photograph, with the uploaded menu image as a fallback. */
 export default function FoodImage({ src, alt, category, className = '' }) {
-  const [failed, setFailed] = useState(false);
+  const [stage, setStage] = useState('photo');
   const photo = photoUrl(alt);
-  const selected = !failed && photo ? photo : src ? imageUrl(src) : '';
-  if (!selected || (failed && !src)) {
+  const selected = stage === 'photo' && photo ? photo : stage !== 'fallback' && src ? imageUrl(src) : '';
+  if (!selected) {
     return (
       <div className={`flex items-center justify-center bg-gradient-to-br from-brand-50 to-brand-100 ${className}`}>
         <span className="text-5xl" role="img" aria-label={alt}>{CATEGORY_EMOJI[category] || '🍽️'}</span>
@@ -62,7 +62,7 @@ export default function FoodImage({ src, alt, category, className = '' }) {
       src={selected}
       alt={alt}
       loading="lazy"
-      onError={() => setFailed(true)}
+      onError={() => setStage((current) => current === 'photo' && src ? 'upload' : 'fallback')}
       className={`object-cover ${className}`}
     />
   );

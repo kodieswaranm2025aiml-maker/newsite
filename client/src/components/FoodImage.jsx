@@ -16,7 +16,6 @@ const VERIFIED_PHOTOS = {
   'Fruit Bowl': 'https://commons.wikimedia.org/wiki/Special:FilePath/Fruit%20Salad%20Or%20Fruit%20Bowl.jpg',
   'Buttermilk': 'https://commons.wikimedia.org/wiki/Special:FilePath/Masala%20Buttermilk.JPG',
   'Boiled Eggs': 'https://commons.wikimedia.org/wiki/Special:FilePath/Boiled%20eggs%20on%20a%20white%20plate.jpg',
-  'Egg Roll': 'https://commons.wikimedia.org/wiki/Special:FilePath/Egg%20Roll.jpg',
   'Curd Rice': 'https://static.toiimg.com/photo/64933517.cms',
   'Ghee Roast Dosa': 'https://media-assets.swiggy.com/swiggy/image/upload/fl_lossy%2Cf_auto%2Cq_auto/539b303d3eb4bf5701ff306c15858375',
   // Kal Dosa: Wikimedia Commons, CC BY-SA 4.0 (credit: Sannidhishetty).

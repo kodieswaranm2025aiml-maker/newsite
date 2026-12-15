@@ -13,6 +13,12 @@ const VERIFIED_PHOTOS = {
   // Onion Uttapam: Banana Leaf Kitchen menu photo.
   'Onion Uttapam': 'https://static.wixstatic.com/media/ec36cd_07e4edcdc56341ab85760d6339cc67d3~mv2.jpg',
   'Rava Upma': 'https://media.assettype.com/gulfnews%2F2024-11-18%2F1l8puqn9%2Fguide_to_making_rava_upma_at_home_17f69d100ee_original_ratio.jpg',
+  // Wikimedia Commons dish-specific photographs (CC BY-SA; see source credits).
+  'Kuzhi Paniyaram (6 pcs)': 'https://upload.wikimedia.org/wikipedia/commons/e/e1/Kuzhi_Paniyaram-Grand_Sweets_and_Snacks-Chennai%2C_Tamil_Nadu-0620.jpg',
+  'Idiyappam (3 pcs)': 'https://upload.wikimedia.org/wikipedia/commons/7/75/Idiyapam_with_Chutney.jpg',
+  'Onion Uttapam': 'https://upload.wikimedia.org/wikipedia/commons/8/80/Tamil_Uthappam.jpg',
+  'Puliyodarai': 'https://upload.wikimedia.org/wikipedia/commons/f/f3/Puliyogare.jpg',
+  'Tomato Rice': 'https://upload.wikimedia.org/wikipedia/commons/2/2b/Tomato_Rice_-_1.jpg',
   'Kothu Parotta': 'https://images.deliveryhero.io/image/talabat/MenuItems/MADURAI_SPLKOTTHU_POROTTA638343723861635700.jpg',
   'Sakkarai Pongal': 'https://aahaaramonline.com/wp-content/uploads/2013/01/Sakkarai_Pongal-683x1024.jpg',
   'Mysore Pak': 'https://images.chefpriya.com/traditional-ghee-mysore-pak-delight.png',

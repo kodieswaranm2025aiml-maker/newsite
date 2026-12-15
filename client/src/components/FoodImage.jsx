@@ -6,6 +6,17 @@ import { CATEGORY_EMOJI } from '../utils/constants.js';
 // Items without a verified match deliberately use their own uploaded menu asset
 // rather than borrowing an unrelated photograph.
 const VERIFIED_PHOTOS = {
+  // Exact dish photographs from Wikimedia Commons; attribution is recorded in FOOD_IMAGE_CREDITS.md.
+  'Paneer Tikka Roll': 'https://commons.wikimedia.org/wiki/Special:FilePath/Paneer_kathi_roll_homemade.jpg',
+  'Paneer Tikka Roll (1 pc)': 'https://commons.wikimedia.org/wiki/Special:FilePath/Paneer_kathi_roll_homemade.jpg',
+  'Chicken Roll': 'https://commons.wikimedia.org/wiki/Special:FilePath/Kolkata%20Chicken%20Roll.jpg',
+  'Chicken Roll (1 pc)': 'https://commons.wikimedia.org/wiki/Special:FilePath/Kolkata%20Chicken%20Roll.jpg',
+  'Gobi Manchurian': 'https://commons.wikimedia.org/wiki/Special:FilePath/Dry%20Gobi%20Manchurians.JPG',
+  'Sprouts Salad': 'https://commons.wikimedia.org/wiki/Special:FilePath/Sprouts%20Salad.JPG',
+  'Fruit Bowl': 'https://commons.wikimedia.org/wiki/Special:FilePath/Fruit%20Salad%20Or%20Fruit%20Bowl.jpg',
+  'Buttermilk': 'https://commons.wikimedia.org/wiki/Special:FilePath/Masala%20Buttermilk.JPG',
+  'Boiled Eggs': 'https://commons.wikimedia.org/wiki/Special:FilePath/Boiled%20eggs%20on%20a%20white%20plate.jpg',
+  'Egg Roll': 'https://commons.wikimedia.org/wiki/Special:FilePath/Egg%20Roll.jpg',
   'Curd Rice': 'https://static.toiimg.com/photo/64933517.cms',
   'Ghee Roast Dosa': 'https://media-assets.swiggy.com/swiggy/image/upload/fl_lossy%2Cf_auto%2Cq_auto/539b303d3eb4bf5701ff306c15858375',
   // Kal Dosa: Wikimedia Commons, CC BY-SA 4.0 (credit: Sannidhishetty).
@@ -30,7 +41,7 @@ const VERIFIED_PHOTOS = {
   'Pongal': 'https://commons.wikimedia.org/wiki/Special:FilePath/Ven%20Pongal%20with%20cashew.jpg',
   'Veg Meals': 'https://commons.wikimedia.org/wiki/Special:FilePath/South%20Indian%20Meal%20from%20Erode.jpg',
   'Vada (2 pcs)': 'https://commons.wikimedia.org/wiki/Special:FilePath/Tamil%20Food%20-%20Methu%20Vada.jpg',
-  'Boiled Eggs (2 pcs)': 'https://commons.wikimedia.org/wiki/Special:FilePath/Boiled%20egg%20with%20diced%20onions%20and%20coriander%20leaves.jpg',
+  'Boiled Eggs (2 pcs)': 'https://commons.wikimedia.org/wiki/Special:FilePath/Boiled%20eggs%20on%20a%20white%20plate.jpg',
   'Ragi Dosa': 'https://commons.wikimedia.org/wiki/Special:FilePath/Ragi%20dosa.JPG',
   'Lemon Rice': 'https://commons.wikimedia.org/wiki/Special:FilePath/South%20Indian%20Lemon%20rice.jpg',
   'Coconut Rice': 'https://commons.wikimedia.org/wiki/Special:FilePath/Coconut%20rice.jpg',
